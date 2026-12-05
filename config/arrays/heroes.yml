@@ -425,6 +425,21 @@
   story: |-
     When his father passed, Hanzo was left to lead the Shimada ninja clan. The clan’s elders pushed him to bring his carefree brother, Genji, into line—leading to a confrontation where Hanzo struck Genji down. Horrified, Hanzo abandoned the clan, roaming the world in solitude as punishment. But now, finding out that his brother still lives, Hanzo must decide where this new path will take him.
 -
+  name: Hudson
+  role: Damage
+  subrole: Specialist
+  stadium: false
+  release_date: "2026-12-08"
+  color: "#000000"
+  full_name: Ellis Hudson
+  nationality: United States
+  birth_date: Unknown
+  age: null
+  locations:
+    - Midtown Manhattan, New York, USA
+  description:
+  story:
+-
   name: Junkrat
   role: Damage
   subrole: Specialist

@@ -13,7 +13,7 @@ development:
   reader:
     <<: *default
     database: db/development.sqlite3
-    readonly: true
+    # readonly: true
   writer:
     <<: *default
     database: db/development.sqlite3
