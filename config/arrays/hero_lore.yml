@@ -1,31 +1,25 @@
 # This file is generated via script/get_hero_lore.rb
 
 -
-  hero: "D.Mon"
+  hero: "Hudson"
   entries:
-    - heading: "Esports Champion"
+    - heading: "Awakening"
       paragraphs:
-        - "Yuna Lee, otherwise known as “D.Mon”, was a dominant player in the esports scene during her college years who quickly earned a reputation for her tactical precision and composure under pressure. After years of professional play, Yuna found even more success when a new member joined her team: Hana Song, known better as D.Va. While D.Va carried games with her aggressive playstyle, D.Mon anchored the team, bringing the calm, control, and strategy that secured their victories. The two formed quite the dynamic duo and consistently pushed one another to improve, building an unbreakable friendship."
-    - heading: "Meka Squad"
+        - "When the Omnic Crisis hit, New York City was thrust into violence and chaos. Hudson was caught on the front lines like the rest of the omnics, unconsciously following Anubis’ orders. But upon Awakening, he was among the first to lay down his weapons and find connection with the humans around him. He spent days surveying the wreckage, taking in the vastness of New York City and helping anyone he found who was in need."
+        - "As he learned more about the humans around him and made new connections, he realized he was a skilled conversationalist; even in the wake of the Crisis, he seemed to have a faceplate that people could trust, a natural warmth that led them to open up. Insatiably curious and always seeking new experiences, Hudson eventually found his purpose written in the newspapers littering the sidewalks. Eager to start on his own path, he applied to work as a beat reporter. "
+    - heading: "Working The Beat"
       paragraphs:
-        - "Even after the Omnic Crisis, Korea still faced the threat of the mysterious Gwishin omnics who attacked from a mobile omnium in the East China Sea. Yuna was recruited alongside Hana into the Mobile Exo-Force of the Korean Army, bringing their established synergy into the field. The MEKA squad stood strong for years, but after D.Va joined Overwatch to support the fight against Null sector, there was suddenly a gap left in MEKA’s roster. Without its central striker, the squad struggled to maintain balance."
-        - "Captain Myung appointed D.Mon as the new MEKA squad leader, confident she would find a way to balance the team and keep them strong against the increasing Gwishin attacks. Unaccustomed to the pressure of being in the spotlight, Yuna initially struggled with this added responsibility. Ultimately, she found her footing not by replacing D.Va, but by redefining the team—building a more coordinated, resilient unit that fought together, rather than relying on any single pilot."
-    - heading: "Reign Of Talon"
+        - "Despite some uncertainty around an omnic working in the news, Hudson was able to get a job at a local paper as a junior reporter. His knack for reading people and sociable nature made him well suited to the gig—and after years of honing his style and making connections across the city, he was promoted to investigative reporter."
+        - "Hudson quickly gained a reputation for his dogged pursuit of the truth. There was no story he couldn’t track down—no mystery he couldn’t uncover. He became a household name, known for detailed reports and daring exposés, and he was soon invited to consult for the NYPD. There, he found the answers to cold cases that had long since been labelled unsolvable, and he brought justice to the city’s forgotten victims. But when his detective work uncovered police corruption, Hudson was ousted from his position and blacklisted from the papers where he’d once written headlines. "
+    - heading: "Serving The City"
       paragraphs:
-        - "As D.Mon rebuilt the MEKA squad’s morale and structure, the danger of Talon’s global conquest lingered in the shadows—a threat made real when Vendetta directed the Junkers to attack Busan. Yuna was forced to put everything she had built to the test in real time, defending her home in the wake of Vendetta’s theft of the MEKA base's EMP bomb prototype. Under D.Mon’s leadership, MEKA fought to secure the city from the Junker threat—no longer defined by a single star, but as a unified force."
--
-  hero: "Doctrine"
-  entries:
-    - heading: "Ogundimu Synergies"
+        - "Exiled from the career he’d worked so hard for, Hudson felt lost. But after years of serving his community, the people of New York City stood by him. Its omnic citizens still saw him as a hero—someone who had made it, against all odds—and through the years he’d cultivated a strong network of loyal allies and informants in all sectors of the city. He even learned that the same case that had gotten him kicked out of the news scene had cleared an innocent omnic’s name, and he soon found himself forging strong bonds with the omnics of New York City."
+        - "But it was with one person in particular, an omnic named Rigby M-018, that he made the strongest connection. Rigby was a positive personality that kept Hudson afloat in his darkest times—and he was quick to remind Hudson of all the good he could still do."
+        - "Encouraged by his new friend’s outlook, Hudson decided to found his own private investigation agency and bring on Rigby as his partner. The two set up shop in the heart of Manhattan, and Hudson embraced his new P.I. career. He was determined to let no citizen go underserved and to expose corruption, no matter how powerful its source. He and Rigby made for an unstoppable pair, bringing answers to those who needed them most."
+    - heading: "Invasion Aftermath"
       paragraphs:
-        - "From the very beginning, Tamuka’s life was defined by loss. Orphaned at a young age, his only family left was his younger brother, Tatenda, who suffered from a rare degenerative disease. Fearful of losing the one person he still had, Tamuka devoted himself to finding a way to spare his brother from pain and untimely demise. Hearing of Elaine Esat's achievements in the field of cybernetic engineering, he studied her methods in pursuit of a solution to his woes. As he became a gifted engineer himself, he was hired by Ogundimu Synergies, where his development was supported by Yejide Ogundimu. With each breakthrough in his research, he quietly obsessed over a single question: Could cybernetic evolution be used to reject the inevitability of death?"
-    - heading: "Grave Devotion"
-      paragraphs:
-        - "During the Omnic Crisis, Tamuka designed a replacement limb for Yejide's teenage son, Akande, who'd lost his as a casualty of the conflict. But this would be his final contribution as Chief Engineer of Ogundimu Synergies, for he would leave the company behind when an explosion from the escalating conflict put his brother's life in danger. Though his brother had long since accepted death as a natural part of life, Tamuka refused to lose him. He channeled his efforts into increasingly radical cybernetic experiments, developing a technology capable of siphoning life from external sources to transfer to a host. His initial experiments were successful, but they came at a cost: it was evident that to make any true progress, he would need more sources to (siphon) from. Out of desperation and love, he unleashed his invention in swarms upon a nearby Crisis refugee camp, taking the lives of all its inhabitants to grant Tatenda the vitality required for a life unhindered by illness."
-    - heading: "Watchpoint: Grimsvötn"
-      paragraphs:
-        - "Ecstatic to be his brother's savior, Tamuka reveled in overcoming death itself. But Tatenda was anything but thankful. Horrified by the atrocities his brother committed, he denounced him and turned him in to Overwatch. Tamuka was sentenced to spend the rest of his days in Watchpoint: Grímsvötn, where he would he would be forced to suffer the passage of time and all its ill effects."
-        - "Decades later, his salvation came in the form of Akande Ogundimu, who'd long since taken on the role of Doomfist. Doomfist and his allies staged a jailbreak, reuniting Tamuka with his drone technology, allowing him to restore his youth and rewrite the doctrine of his destiny."
+        - "Null Sector’s invasion swept through New York like a storm. Subjugators filled the streets, sending New York’s omnic population into a panic. Hudson got to work on the front lines, providing aid to the community and helping citizens find shelter. When Null Sector retreated, taking Rigby and countless other subjugated omnics with them, the world had little time to recover. Despite the toll the invasion took on so many communities, the new threat of Vendetta’s conquest quickly captured the world’s attention, and the mystery of the mass-abduction of  omnics remained unsolved. It seemed the world had forgotten about his people—and without Rigby by his side, Hudson found it hard to keep his spirits up. But even as he grieved, Hudson was determined to uphold his promise to protect his community. So he dedicated himself to a new investigation: uncovering Null Sector’s potential whereabouts and finding a way to bring the abducted omnics back home where they belonged."
+        - "With the help of an unlikely ally, Hudson was able to procure one of Null Sector’s subjugation devices. Finally, there was a break in the case. Armed with new information, Hudson continues his search for the missing omnics. "
 -
   hero: "Ana"
   entries:
@@ -135,6 +129,19 @@
       paragraphs:
         - "During a Talon operation at Grand Mesa, Cassidy was deployed to intercept unwelcome guests. There, he found himself face to face with his old companions: the Deadlock Gang. As Overwatch and Helix Securities recover from the attack, Cassidy faces misunderstandings between him and friends of the past. Time will tell whether his business with the gang is really finished."
 -
+  hero: "D.Mon"
+  entries:
+    - heading: "Esports Champion"
+      paragraphs:
+        - "Yuna Lee, otherwise known as “D.Mon”, was a dominant player in the esports scene during her college years who quickly earned a reputation for her tactical precision and composure under pressure. After years of professional play, Yuna found even more success when a new member joined her team: Hana Song, known better as D.Va. While D.Va carried games with her aggressive playstyle, D.Mon anchored the team, bringing the calm, control, and strategy that secured their victories. The two formed quite the dynamic duo and consistently pushed one another to improve, building an unbreakable friendship."
+    - heading: "Meka Squad"
+      paragraphs:
+        - "Even after the Omnic Crisis, Korea still faced the threat of the mysterious Gwishin omnics who attacked from a mobile omnium in the East China Sea. Yuna was recruited alongside Hana into the Mobile Exo-Force of the Korean Army, bringing their established synergy into the field. The MEKA squad stood strong for years, but after D.Va joined Overwatch to support the fight against Null sector, there was suddenly a gap left in MEKA’s roster. Without its central striker, the squad struggled to maintain balance."
+        - "Captain Myung appointed D.Mon as the new MEKA squad leader, confident she would find a way to balance the team and keep them strong against the increasing Gwishin attacks. Unaccustomed to the pressure of being in the spotlight, Yuna initially struggled with this added responsibility. Ultimately, she found her footing not by replacing D.Va, but by redefining the team—building a more coordinated, resilient unit that fought together, rather than relying on any single pilot."
+    - heading: "Reign Of Talon"
+      paragraphs:
+        - "As D.Mon rebuilt the MEKA squad’s morale and structure, the danger of Talon’s global conquest lingered in the shadows—a threat made real when Vendetta directed the Junkers to attack Busan. Yuna was forced to put everything she had built to the test in real time, defending her home in the wake of Vendetta’s theft of the MEKA base's EMP bomb prototype. Under D.Mon’s leadership, MEKA fought to secure the city from the Junker threat—no longer defined by a single star, but as a unified force."
+-
   hero: "D.Va"
   entries:
     - heading: "Gwishin"
@@ -148,6 +155,22 @@
     - heading: "Reign of Talon"
       paragraphs:
         - "When Vendetta dispatched Talon and the Junkers to strike Busan, Overwatch stepped in to help, giving D.Va the opportunity to fight alongside her old squad again. Faced with the theft of MEKA's EMP bomb prototype and a city under siege, D.Va fell in line to support her best friend and new leader of the MEKA Squad, D.Mon, against the Junker assault. With the MEKA Squad thriving on their own, D.Va returned to her post with Overwatch, knowing Busan was in capable hands."
+-
+  hero: "Doctrine"
+  entries:
+    - heading: "Ogundimu Synergies"
+      paragraphs:
+        - "From the very beginning, Tamuka’s life was defined by loss. Orphaned at a young age, his only family left was his younger brother, Tatenda, who suffered from a rare degenerative disease. Fearful of losing the one person he still had, Tamuka devoted himself to finding a way to spare his brother from pain and untimely demise. Hearing of Elaine Esat's achievements in the field of cybernetic engineering, he studied her methods in pursuit of a solution to his woes. As he became a gifted engineer himself, he was hired by Ogundimu Synergies, where his development was supported by Yejide Ogundimu. With each breakthrough in his research, he quietly obsessed over a single question: Could cybernetic evolution be used to reject the inevitability of death?"
+    - heading: "Grave Devotion"
+      paragraphs:
+        - "During the Omnic Crisis, Tamuka designed a replacement limb for Yejide's teenage son, Akande, who'd lost his as a casualty of the conflict. But this would be his final contribution as Chief Engineer of Ogundimu Synergies, for he would leave the company behind when an explosion from the escalating conflict put his brother's life in danger. Though his brother had long since accepted death as a natural part of life, Tamuka refused to lose him. He channeled his efforts into increasingly radical cybernetic experiments, developing a technology capable of siphoning life from external sources to transfer to a host. His initial experiments were successful, but they came at a cost: it was evident that to make any true progress, he would need more sources to (siphon) from. Out of desperation and love, he unleashed his invention in swarms upon a nearby Crisis refugee camp, taking the lives of all its inhabitants to grant Tatenda the vitality required for a life unhindered by illness."
+    - heading: "Watchpoint: Grimsvötn"
+      paragraphs:
+        - "Ecstatic to be his brother's savior, Tamuka reveled in overcoming death itself. But Tatenda was anything but thankful. Horrified by the atrocities his brother committed, he denounced him and turned him in to Overwatch. Tamuka was sentenced to spend the rest of his days in Watchpoint: Grímsvötn, where he would he would be forced to suffer the passage of time and all its ill effects."
+        - "Decades later, his salvation came in the form of Akande Ogundimu, who'd long since taken on the role of Doomfist. Doomfist and his allies staged a jailbreak, reuniting Tamuka with his drone technology, allowing him to restore his youth and rewrite the doctrine of his destiny."
+    - heading: "Reign Of Talon"
+      paragraphs:
+        - "Akande had come to Doctrine with an important, potentially impossible task: the forging of a new Doomfist gauntlet. Thanks to Doctrine's masterful work, Doomfist reclaimed his throne from Vendetta. As the reunited Talon council rebuilt their operations, Doctrine saw to bolstering Watchpoint: Grímsvötn's defenses. He drew upon a lifetime of cybernetic engineering genius to design experimental defense technologies for the facility to ensure that outside forces couldn't readily reclaim the base. Now, as a new conflict unfolds, he and the rest of Talon are more prepared than ever to surpass the organization’s former glory. "
 -
   hero: "Domina"
   entries:
@@ -176,7 +199,12 @@
         - "Eight years prior to Null Sector’s global assault, Doomfist was captured by an Overwatch strike team that included Tracer, Winston, and Genji. He was imprisoned in a maximum-security facility, where he waited patiently for his plots to play out. It was only when he sensed the time had come that he broke out of his prison and recovered his gauntlet. Now, Doomfist has retaken his place in Talon, ready to drive the organization and humanity to its natural point of refinement through global conflict."
     - heading: "Doomfist's Fall"
       paragraphs:
-        - "After years of shaping Talon’s philosophy and ruling through strength, Doomfist finally encountered a challenge he could not overcome. His claim to the throne was challenged by none other than Colosseo champion Vendetta. In a violent clash, Vendetta bested him in combat, severing his gauntlet and sending him plummeting to his doom. No one has seen or heard from him since, and whatever fate befell him remains unknown."
+        - "After years of shaping Talon’s philosophy and ruling through strength, Doomfist finally encountered a challenge he could not overcome. His claim to the throne was challenged by none other than Colosseo champion Vendetta. In a violent clash, Vendetta bested him in combat, severing his gauntlet and sending him plummeting to his doom."
+    - heading: "New Evolution"
+      paragraphs:
+        - "Doomfist survived his fall, but the experience forced him to confront how far he had strayed from the philosophy that once guided him. Determined to overcome this defeat, Akande Ogundimu reignited his ambition and began his climb anew."
+        - "Aided by Sombra, Reaper, and Widowmaker, Doomfist infiltrated the Grímsvötn containment facility and freed his old ally Doctrine, who forged him a new gauntlet. With his strength restored, Doomfist challenged and defeated Vendetta, leaving Overwatch to take her into custody."
+        - "With Vendetta removed, Doomfist reclaimed Talon, and from the newly fortified Watchpoint: Grimsvötn, he and his allies now work to forge a stronger world through conflict. "
 -
   hero: "Echo"
   entries:
@@ -539,7 +567,8 @@
         - "After all, their names are among the many on Reaper’s list."
     - heading: "Reign of Talon"
       paragraphs:
-        - "As soon as Vendetta assumed control of Talon, Reaper went dark. He neither cared for Vendetta's goals nor did he believe his life would be spared —especially since he was responsible for her father's demise."
+        - "As soon as Vendetta assumed control of Talon, Reaper went dark. He neither cared for Vendetta's goals nor believed his life would be spared--especially given he had been directly responsible for her father's demise."
+        - "After regrouping with Doomfist, Reaper began suffering the effects of withdrawal from Moira's experiments. Though he found himself struggling with maintaining his corporeal form, he felt free of the rage that had once clouded his mind. Upon Vendetta's defeat, Reaper reclaimed his place as one of Talon's deadliest operatives. "
 -
   hero: "Reinhardt"
   entries:
@@ -622,7 +651,8 @@
         - "De Kuiper continues to develop his powers in hopes of unlocking the secrets of the universe, unaware that Talon is using both him and his research."
     - heading: "Reign of Talon"
       paragraphs:
-        - "With Talon under Vendetta’s rule, Sigma has been thrown into containment. Per Vendetta, he is no human, but a volatile weapon—and should be treated as such. Until she has need of such a tool, Sigma remains confined, holding out hope that one day someone might free him from this torment.  "
+        - "With Talon under Vendetta’s rule, Sigma was kept in containment. Per Vendetta, he was no human, but a volatile weapon—and should be treated as such. Until she had need of such a tool, Sigma remained confined, holding out hope that one day someone might free him from his torment.    "
+        - "That freedom would come when his old friend Sombra returned at the height of Vendetta's power. She sought out Sigma, who had grown devastatingly unstable under Vendetta's cruel treatment. But through their connection, she managed to save him from his own mind and Vendetta's rule, promising him that from then on, they would have the freedom to go anywhere they want. For now, Sigma remains with Talon, and Sombra ensures he will not face such cruelty again on her watch. "
 -
   hero: "Sojourn"
   entries:
@@ -643,6 +673,11 @@
     - heading: "Reign of Talon"
       paragraphs:
         - "Sojourn had never intended to remain with Overwatch. She anticipated the organization to be disbanded once again following Null Sector’s withdrawal, but in the face of the Talon’s global threat, she finds herself leading the team yet again. Her troubles extend beyond the battlefield, however, as the UN holds Overwatch’s fate in limbo."
+    - heading: "New Era"
+      paragraphs:
+        - "The fight against Vendetta and Talon in Rome put Sojourn and the newly reformed Overwatch to the test, but eventually, the team seized victory from the wolf's mouth. In the aftermath, Sojourn made the difficult choice to let Doomfist walk away, putting an end to one battle while knowing another might someday follow. "
+        - "Their success in Rome marked a turning point. The IJC officially reinstated Overwatch, with the condition that the organization coordinate directly with Helix Securities. After years spent watching Overwatch fall apart and piece itself back together, Sojourn could not be prouder of the team that answered the call and everything they had accomplished together. "
+        - "But Sojourn knows better than to mistake victory for peace. As she watches the horizon for whatever threat comes next, one thing gives her confidence: when the world needs Overwatch again, they’ll be ready."
 -
   hero: "Soldier: 76"
   entries:
@@ -670,7 +705,8 @@
         - "Whatever services she provides for Talon, only a fool would forget that Sombra’s agenda is her own. But while Sombra remains on the hunt for her prey, Talon gets the best hacker money can’t buy."
     - heading: "Reign of Talon"
       paragraphs:
-        - "Sombra had no desire to serve a Talon controlled by Vendetta, choosing to leave on her own terms. However, with Sigma still held prisoner by Talon, she continues to operate from the shadows, keeping a careful eye on every situation about to unfold."
+        - "Sombra had no desire to serve in a Talon controlled by Vendetta, choosing to leave on her own terms. However, with Sigma still held prisoner by Talon, she kept a careful eye on Vendetta’s every move, operating from the shadows as the situation unfolded."
+        - "After learning that Doomfist survived, Sombra regrouped with him, helping him free the imprisoned Doctrine from Grimsvötn. From there, she followed Doomfist to Rome, where her only mission was to rescue Sigma. After wrenching him from his own madness, she promised him that from then on, they'd be free to go wherever they want. Though she’s sticking with Talon for now, she ensures that no one will hurt Sigma under her watch. "
 -
   hero: "Symmetra"
   entries:
@@ -733,6 +769,11 @@
         - "Colosseo sponsorships became business partnerships; fame meant invitations to private events with Europe’s elite; and gambling and rigged matches behind the scenes at the Colosseo gave her a wealth of information to use as blackmail. Many newcomers to the Colosseo idolized Vendetta’s relentless nature and swore to follow her lead."
         - "Through it all, she kept her eye on Talon, watching as Vialli led it to ruin and Doomfist failed to capitalize on its potential. After careful planning, Vendetta used her influence to seize back some of her father’s territory and take out a Talon council member as a message, proving that her ambition would not rest."
         - "Vendetta’s quest for power is transparent; among the members of Talon, there is no shortage of controversy surrounding her growing influence. As she fights to build her own empire, she has forged powerful allegiances that position her to be a threat not just to Talon, but the entire world."
+    - heading: "Reign Of Talon"
+      paragraphs:
+        - "Vendetta’s reign began with the unthinkable: the defeat of Doomfist. Seizing control of Talon in the wake of his defeat, she remade the organization around her own ambitions. As her influence spread, Vendetta forged alliances with powers around the globe—the Hashimoto, the Junkers, Vishkar, and more—accumulating power on a scale few could challenge. Under her rule, Talon’s reach grew farther than ever, and with each victory, Vendetta seemed closer to reshaping the world in her image. "
+        - "Vendetta’s campaign eventually brought her into open conflict with Overwatch. But after issuing a challenge to the world’s leaders in Rome, an even greater surprise arrived to meet her: Doomfist had returned. When he challenged her, Vendetta refused to back down, determined to prove that Talon’s future belonged to her. But despite every advantage and the power she had accrued, Doomfist proved too great a match. In the end, Vendetta was defeated. "
+        - "Now imprisoned under IJC supervision, Vendetta has lost the empire she fought to claim, but her ambition is a flame that will never burn out. For the first time, her next move is uncertain. But if there is one thing Vendetta has proven, it is that she does not accept defeat quietly."
 -
   hero: "Venture"
   entries:
@@ -768,7 +809,8 @@
         - "An unstoppable killer, Widowmaker’s crosshairs are perhaps the most dangerous place in the world."
     - heading: "Reign of Talon"
       paragraphs:
-        - "When Vendetta took control over Talon, Widowmaker seized her chance to break free of Moira’s grip. Since then, she has slipped into the night, an unseen and unbound free agent. Though she still craves the precision of assassination, she acts only on her own deadly terms."
+        - "When Vendetta took over Talon, Widowmaker seized her chance to break free of Moira's grip. She slipped into the night, a free agent acting only on her own deadly terms."
+        - "But while she had gained freedom of a kind, Widowmaker began suffering the effects of withdrawal from Moira's serums. Haunted by memories of her late husband and his brutal death, she found herself quick to anger, her usually cool demeanor cracked. Though she ultimately rallied to Doomfist's cause and helped him reclaim Talon's mantle, she must now weigh her pain against her need for independence. "
 -
   hero: "Winston"
   entries:
@@ -785,6 +827,10 @@
         - "He would soon transform this longing into action. After the Reaper infiltrated Watchpoint: Gibraltar seeking the roster of former Overwatch agents, Winston repelled the Talon operative and sent out a global recall order for the agents of Overwatch to return to duty. Tracer was the first to respond, and he joined her in King’s Row, where the two successfully took out a suspected Null Sector agent and repaired the Grid, critical infrastructure to the omnics there."
         - "Inspired by their success in London, Winston remained hopeful that other ex-Overwatch agents would respond to his recall. He and Tracer embarked on a series of missions while they awaited their former comrades, even thwarting Widowmaker and Reaper in a high-profile attack on the Overwatch Museum in New York. But over a year from the recall, only Mei had joined them at Watchpoint: Gibraltar. When Winston intercepted news of the Null Sector attack in Paris, he realized it was likely to be Overwatch’s final battle. But Winston’s patience and faith were not in vain, as Genji, Mercy, Echo, Brigitte, and Reinhardt joined the fight."
         - "As more former Overwatch agents (and new blood) step forward to answer the call, Winston remains the steadfast beacon of a future worth fighting for."
+    - heading: "Reign Of Talon"
+      paragraphs:
+        - "During an attack on Busan by Talon and the Junkers, Overwatch was called upon to help defend the city. Though Vendetta escaped with MEKA’s EMP bomb prototype, MEKA and Overwatch succeeded in capturing Wrecking Ball. Hoping to uncover more of Vendetta’s plans, Winston was tasked with interrogating the tight-lipped Junker pilot. But what began as a mission debrief became a long-overdue reunion. Face-to-face for the first time since escaping Horizon Lunar Colony, Winston and Hammond were forced to confront the realities of their shared past. Though they parted ways in Busan, Winston assured Hammond that he would always have a friend on this world—words that Hammond would remember. "
+        - "In the battles that followed, Winston and his allies retook Watchpoint: Gibraltar and reclaimed the home from which he had sent out his desperate Recall years before. Soon after, Overwatch was officially reinstated, finally giving the organization, and the heroes who had answered Winston’s call, a chance to begin again. What started with one hopeful message sent out into the world had become something real, and there was no mistaking it this time: Overwatch was back."
 -
   hero: "Wrecking Ball"
   entries:
