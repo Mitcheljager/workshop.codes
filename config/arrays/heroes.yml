@@ -430,15 +430,17 @@
   subrole: Specialist
   stadium: false
   release_date: "2026-12-08"
-  color: "#000000"
+  color: "#3e2f2f"
   full_name: Ellis Hudson
   nationality: United States
-  birth_date: Unknown
-  age: null
+  birth_date: "03-14"
+  age: 46
   locations:
     - Midtown Manhattan, New York, USA
-  description:
-  story:
+  description: |-
+    A private detective and local legend, Hudson will stop at nothing to uncover the truth.
+  story: |-
+    A fella with a knack for seeing people’s true colors, Hudson was the first omnic in New York’s news scene and worked his way up the ranks as an investigative reporter. After uncovering corruption while working a case with the local police, Hudson found himself blacklisted from all the papers where he’d once written headlines. Now, years later, he’s a local legend running his own detective agency—and the only one with the guts and grim determination to track down the omnics who went missing after Null Sector’s invasion.
 -
   name: Junkrat
   role: Damage
