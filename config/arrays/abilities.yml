@@ -278,6 +278,18 @@
 - Reconstitution: [Hazard, Perk]
 - Off the Top: [Hazard, Perk, Removed]
 
+# Hudson
+- Stakeout: [Hudson, Ability, Passive]
+- Interrogator: [Hudson, Ability, Primary Fier]
+- Weatherproof: [Hudson, Ability, Secondary Fire]
+- High Line: [Hudson, Ability, Ability 1]
+- Roughhouse: [Hudson, Ability, Ability 2]
+- Lights Out: [Hudson, Ability, Ultimate]
+- Storm Protection: [Hudson, Perk]
+- Wiretap: [Hudson, Perk]
+- Static Recharge: [Hudson, Perk]
+- Knockout: [Hudson, Perk]
+
 # Illari
 - Solar Rifle: [Illari, Ability, Primary Fire]
 - Solar Rifle Alt: [Illari, Ability, Secondary Fire]
