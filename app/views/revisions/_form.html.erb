@@ -27,8 +27,9 @@
     <%= form.label :description, "Update Notes", class: "form-label" %>
 
     <div class="form-hint">
-      Write a short summary of what has changed in this version in relation to the previous.
-      <strong>This description is full Markdown enabled.</strong>
+      Write a short summary of what has changed in this version in relation to the previous.<br>
+      <strong>This description is full Markdown enabled.</strong><br>
+      <%= render "ai_content_note" %>
     </div>
 
     <%= form.text_area :description, class: "form-input form-textarea", data: { role: "simple-mde", max_length: REVISION_DESCRIPTION_LIMIT, abilities: ability_icons, heroes: hero_names } %>

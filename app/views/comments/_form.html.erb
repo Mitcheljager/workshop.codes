@@ -14,6 +14,8 @@
         placeholder: "Leave a comment... Please remember to be kind and respectful, these are real people, just like you!",
         data: { role: "comment-input character-count", max: 2000 },
         required: true %>
+
+      <p class="text-small mb-0"><%= render "ai_content_note" %></p>
     </div>
 
     <%= button_tag defined?(comment) ? "Edit" : "Comment", class: "button mt-1/4", data: { disable_with: "Posting..." } %>

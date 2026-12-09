@@ -11,7 +11,7 @@
 
   <p>Content should be in English, factual, clear, and concise.</p>
 
-  <p><strong>Please note that content written by generative AI is highly discouraged and may be subject to removal.</strong></p>
+  <p><%= render "ai_content_note" %></p>
 </blockquote>
 
 <%= form_for @article, remote: true, data: { role: "article-form" }, html: { autocomplete: "off" } do |form| %>

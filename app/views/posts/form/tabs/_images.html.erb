@@ -6,8 +6,8 @@
 
     <p class="form-hint mt-0" id="image-upload-hint">
       <strong>Include an image (or video) at the top of your post.</strong> If you add more than 1 image it turns in to an image slider. All images are displayed in a 900x500 format.<br>
-      Images created with generative AI are not permitted.<br>
-      <strong>The first image will be your thumbnail.</strong>
+      The first image will be your thumbnail.<br>
+      <span class="text-orange">Images created with generative AI are not permitted.</span>
     </p>
 
     <%= form.file_field :images, multiple: true, direct_upload: true, class: "hidden-field", data: { action: "form-images" }, aria: { describedby: "image-upload-hint", labelledby: "images-title" } %>
@@ -51,7 +51,7 @@
       This image is displayed at the top of your post, replacing the regular header.<br>
       Please use an image without text, that is not too busy, and allows for other content to be easily read when on top of it.<br>
       Don't use the same image you might have used in the carousel above.<br>
-      Images created with generative AI are not permitted.
+      <span class="text-orange">Images created with generative AI are not permitted.</span>
     </p>
 
     <% begin %>
