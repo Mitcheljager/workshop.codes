@@ -37,6 +37,7 @@ import * as scrollIndicator from "@src/scroll-indicator"
 import * as scrollIntoViewOnLoad from "@src/scroll-into-view-on-load"
 import * as searchTable from "@src/search-table"
 import * as sticky from "@src/sticky"
+import * as stringLights from "@src/string-lights"
 import * as tabs from "@src/tabs"
 import * as toggleContent from "@src/toggle-content"
 import * as youtubePreview from "@src/youtube-preview"
@@ -65,6 +66,7 @@ document.addEventListener("turbolinks:load", () => {
   scrollIndicator.bind()
   sticky.bind()
   searchTable.bind()
+  stringLights.bind()
   tabs.bind()
   toggleContent.bind()
   youtubePreview.bind()

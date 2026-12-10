@@ -63,5 +63,11 @@
       <%= svelte_component "Alerts", { initialAlerts: flash.to_json } %>
       <%= svelte_component "Ollie", { imageFlyBy: vite_asset_url("images/ollie/ollie-float.png"), imageHeart: vite_asset_url("images/ollie/ollie-heart.png") } %>
     <% end %>
+
+    <picture class="string-lights" data-role="string-lights" style="display: none">
+      <source srcset=" <%= vite_asset_url "images/layout/string-lights_md.png" %> 900w, <%= vite_asset_url "images/layout/string-lights_lg.png" %> 1920w" type="image/png">
+
+      <%= vite_image_tag "images/layout/string-lights_lg.png", alt: "" %>
+    </picture>
   </body>
 </html>
