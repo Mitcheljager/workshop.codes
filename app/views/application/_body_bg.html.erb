@@ -13,12 +13,12 @@
       <% else %>
         <source
           srcset="
-            <%= vite_asset_url "images/layout/header-bg_sm.webp" %> 640w,
-            <%= vite_asset_url "images/layout/header-bg_md.webp" %> 960w,
-            <%= vite_asset_url "images/layout/header-bg_lg.webp" %> 1920w"
-          type="image/webp">
+            <%= vite_asset_url "images/layout/header-bg-christmas_sm.webp" %> 640w,
+            <%= vite_asset_url "images/layout/header-bg-christmas_md.webp" %> 960w,
+            <%= vite_asset_url "images/layout/header-bg-christmas_lg.webp" %> 1920w"
+          type="image/jpg">
 
-        <%= vite_image_tag "images/layout/header-bg_lg.webp", alt: "", height: 400, width: 1920, fetchpriority: "high" %>
+        <%= vite_image_tag "images/layout/header-bg_lg.jpg", alt: "", height: 400, width: 1920, fetchpriority: "high" %>
       <% end %>
     <% elsif yield(:replace_body_bg) == "user" %>
       <source
