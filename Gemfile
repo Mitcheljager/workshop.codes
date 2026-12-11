@@ -30,7 +30,7 @@ gem "numo-narray", git: "https://github.com/ruby-numo/numo-narray.git"
 gem "omniauth-bnet"
 gem "omniauth-discord"
 gem "omniauth-rails_csrf_protection" # Mitigate CVE-2015-9284
-gem "puma", "~> 5.6"
+gem "puma", "7.2.1"
 gem "rails", "~> 8.0.0"
 gem "rails_same_site_cookie"
 gem "redcarpet"

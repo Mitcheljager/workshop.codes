@@ -419,7 +419,7 @@ GEM
       byebug (~> 11.0)
       pry (>= 0.13, < 0.15)
     public_suffix (7.0.5)
-    puma (5.6.9)
+    puma (7.2.1)
       nio4r (~> 2.0)
     query_count (1.1.1)
       activerecord (>= 4.2)
@@ -684,7 +684,7 @@ DEPENDENCIES
   omniauth-discord
   omniauth-rails_csrf_protection
   pry-byebug (~> 3.10.1)
-  puma (~> 5.6)
+  puma (= 7.2.1)
   query_count
   rails (~> 8.0.0)
   rails_same_site_cookie
