@@ -1,9 +1,12 @@
 class SearchController < ApplicationController
+  include ChallengeHelper
+
   wrap_parameters format: [:html, :js]
 
   skip_before_action :verify_authenticity_token, only: [:index]
 
   before_action :redirect_invalid_params
+  before_action :possibly_render_challenge, if: -> { params.keys.without("controller", "action", "default").length > 2 || params[:page].to_i > 2 }
 
   def index
     # Handle old uses of search instead of query as the name
@@ -35,8 +38,7 @@ class SearchController < ApplicationController
 
   def show
     if params.keys.without("controller", "action", "default").length == 0
-      redirect_to latest_path
-      return
+      redirect_to latest_path and return
     end
 
     render_404 and return if search_params[:page].present? && search_params[:page].to_i > FILTER_MAX_PAGES
@@ -139,7 +141,7 @@ class SearchController < ApplicationController
   end
 
   def search_params
-    params.permit(:category, :code, :hero, :map, :sort, :expired, :author, :players, :search, :query, :page)
+    params.permit(:category, :code, :hero, :map, :sort, :expired, :author, :players, :search, :query, :page, :format)
   end
 
   def redirect_invalid_params

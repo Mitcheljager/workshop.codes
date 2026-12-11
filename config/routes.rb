@@ -164,6 +164,8 @@ Rails.application.routes.draw do
 
   get "derived_from/:post_id", to: "derivatives#derived_from", as: "derived_from"
 
+  post "challenge", to: "challenge#submit", as: "challenge"
+
   constraints code: /.{5,6}/ do
     resources :posts, param: :code, path: "", concerns: :paginatable, except: [:index, :show, :create]
     get ":code", to: "posts#show"
