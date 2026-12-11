@@ -30,11 +30,11 @@ module ChallengeHelper
     return if current_user.present?
     return if !request.format.html?
 
-    if stored_challenge_result == true
-      return
-    elsif stored_challenge_result == false
-      head :unauthorized and return
-    end
+    stored_result = stored_challenge_result
+
+    return true if stored_result == true
+    reject_by_challenge and return if stored_result == false
+    reject_by_challenge and return if increment_challenge_attempt_count > 5
 
     heroes_by_role = heroes.group_by { |item| item["role"] }
 
@@ -54,15 +54,31 @@ module ChallengeHelper
     Base64.encode64(sorted_slugs).strip
   end
 
-  def challenge_cache_key
+  def challenge_result_cache_key
     "challenge_result_#{request.ip}"
   end
 
+  def challenge_attempt_cache_key
+    "challenge_attempt_count_#{request.ip}"
+  end
+
   def stored_challenge_result
-    Rails.cache.read(challenge_cache_key)
+    Rails.cache.read(challenge_result_cache_key)
   end
 
   def store_challenge_result(success)
-    Rails.cache.write(challenge_cache_key, success, expires_in: success ? 1.day : 30.minutes)
+    Rails.cache.write(challenge_result_cache_key, success, expires_in: success ? 1.day : 30.minutes)
+  end
+
+  def increment_challenge_attempt_count
+    count = (Rails.cache.read(challenge_attempt_cache_key) || 0) + 1
+
+    Rails.cache.write(challenge_attempt_cache_key, count, expires_in: 30.minutes)
+
+    count
+  end
+
+  def reject_by_challenge
+    head :unauthorized
   end
 end
