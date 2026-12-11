@@ -1,4 +1,4 @@
-<div class="max-width">
+<div class="challenge">
   <h1 class="heading"><strong>Hold up</strong>, security check!</h1>
 
   <p>Sorry about this. Massively increased bot traffic has made security checks for some pages necessary. Up to 90% all traffic on a given day can be attributed to bots. You are caught in the crossfire, apologies!</p>
@@ -11,14 +11,14 @@
   <%= form_for :challenge, url: challenge_path, method: :post do |form| %>
     <%= form.hidden_field :key, value: @key %>
 
-    <div class="challenge">
+    <div class="grid">
       <% @heroes.each do |hero| %>
         <% name = hero["name"] %>
         <% slug = hero_name_to_slug(name) %>
 
         <%= form.check_box :heroes, { multiple: true, class: "hidden-field", autocomplete: "off" }, slug %>
 
-        <%= label_tag "challenge_heroes_#{slug}", class: "challenge__item" do %>
+        <%= label_tag "challenge_heroes_#{slug}", class: "grid__item" do %>
           <%= vite_image_tag hero_name_to_icon_url(name, size = 100), width: 100, height: 100 %>
           <span><%= name %></span>
         <% end %>
@@ -30,25 +30,25 @@
 </div>
 
 <style>
-  form {
-    max-width: calc(300px + 1.5rem);
-    margin: 0 auto;
-  }
-
-  .max-width {
+  .challenge {
     max-width: 500px;
     margin: 0 auto;
     text-align: center;
+
+    form {
+      max-width: calc(300px + 1.5rem);
+      margin: 0 auto;
+    }
   }
 
-  .challenge {
+  .grid {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     gap: 0.75rem;
     margin: 1.5rem 0;
   }
 
-  .challenge__item {
+  .grid__item {
     display: flex;
     flex-direction: column;
     background: var(--bg-darker);
