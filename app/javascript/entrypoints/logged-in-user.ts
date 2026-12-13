@@ -12,7 +12,7 @@ import TagsForm from "@src/components/form/Tags.svelte"
 import DerivativesForm from "@src/components/form/Derivatives.svelte"
 import Notifications from "@src/components/Notifications.svelte"
 import Ollie from "@src/components/Ollie.svelte"
-import { LinkedChart, LinkedLabel } from "svelte-tiny-linked-charts"
+import { LinkedChart, LinkedLabel, LinkedValue } from "svelte-tiny-linked-charts"
 
 import * as applyCustomCss from "@src/apply-custom-css"
 import * as blocks from "@src/blocks"
@@ -44,6 +44,7 @@ document.addEventListener("turbolinks:load", () => {
     Notifications: Notifications,
     LinkedChart: LinkedChart,
     LinkedLabel: LinkedLabel,
+    LinkedValue: LinkedValue,
     Ollie: Ollie
   }
 

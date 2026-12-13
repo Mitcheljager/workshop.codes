@@ -102,27 +102,34 @@
     <%= svelte_component("LinkedLabel", { linked: "posts", empty: "Hover to see value per day" }) %>
 
     <h3 class="mt-1/1">Total views per day</h3>
-    <div class="linked-chart">
+    <div class="linked-chart linked-chart--full-width bg-darker p-1/4 br-1">
       <%= svelte_component("LinkedChart", {
           linked: "posts",
+          uid: "views",
           labels: @views.map { |view| view[:date] },
           values: @views.map { |view| view[:value] },
+          width: 600,
+          height: 100,
+          barMinWidth: 1,
           fill: "var(--primary)",
-          showValue: true,
-          valuePosition: "floating",
           tabindex: 0 }) %>
+
+      <%= svelte_component("LinkedValue", { uid: "views", empty: "&nbsp;" }) %>
     </div>
 
     <h3 class="mt-1/1">Total copies per day</h3>
-    <div class="linked-chart">
+    <div class="linked-chart linked-chart--full-width bg-darker p-1/4 br-1">
       <%= svelte_component("LinkedChart", {
           linked: "posts",
+          uid: "copies",
           labels: @copies.map { |copy| copy[:date] },
           values: @copies.map { |copy| copy[:value] },
+          width: 600,
+          height: 100,
+          barMinWidth: 1,
           fill: "var(--primary)",
-          showValue: true,
-          valuePosition: "floating",
           tabindex: 0 }) %>
+      <%= svelte_component("LinkedValue", { uid: "copies", empty: "&nbsp;" }) %>
     </div>
   </div>
 </div>

@@ -1,6 +1,12 @@
 .linked-chart {
   grid-area: chart;
   position: relative;
+
+  &--full-width {
+    svg {
+      width: 100%;
+    }
+  }
 }
 
 .tiny-linked-charts-value {
