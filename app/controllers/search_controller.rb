@@ -16,7 +16,7 @@ class SearchController < ApplicationController
 
     if search_params[:query].present?
       respond_to do |format|
-        redirect_to build_search_path(:search, search_params[:query]), format:
+        redirect_to build_search_path(:search, search_params[:query]), status: :moved_permanently, format:
       end
     else
       redirect_back fallback_location: latest_path
