@@ -28,7 +28,7 @@
 module ChallengeHelper
   def possibly_render_challenge
     return if current_user.present?
-    return if !request.format.html?
+    return if !request.format.html? && !request.format.text?
 
     stored_result = stored_challenge_result
 
